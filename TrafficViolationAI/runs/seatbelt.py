@@ -9,8 +9,8 @@ def detect(frame, detections, context):
                 "confidence": det.confidence,
                 "box": det.box,
                 "status": "candidate",
-                "reason": "no_seatbelt class detected",
                 "reason": "no_seatbelt class detected"
+            
             })  
                   
 
