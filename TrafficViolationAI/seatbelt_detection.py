@@ -10,6 +10,7 @@ def detect(frame, detections, context):
                 "box": det.box,
                 "status": "candidate",
                 "reason": "no_seatbelt class detected"
-            })
+            })  
+                  
 
-    return events
+    return events  
